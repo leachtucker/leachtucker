@@ -5,8 +5,4 @@
 
 ## Interests
 
-I am a passionate software engineer with a focus on web and cybersecurity technologies. When I am not programming, I am probably playing video games, outside enjoying the weather, or at the gym! 
-
-## Stats
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=leachtucker&langs_count=5&hide=html&theme=midnight-purple)
+I am a software engineer / builder with a focus on web and cybersecurity technologies. When I am not building, I am probably playing video games, outside enjoying the weather, or at the gym.
